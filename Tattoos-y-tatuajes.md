@@ -1,0 +1,1 @@
+Existen muchas páginas web de tatuajes, pero pocas como bambamsi.com, en la que no solo se pueden ver [fotos de tatuajes](http://bambamsi.com/), sino estar atento al mundo de la moda, el estilo y las tendencias. ¡Me encanta!
